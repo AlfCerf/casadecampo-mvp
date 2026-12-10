@@ -3,485 +3,553 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hotel Casa de Campo · Tandapata 298, San Blas, Cusco</title>
-<meta name="claude:search" content="Propuesta de rediseño de la web de un hotel rústico en San Blas, Cusco, no es el sitio oficial. Portada editorial con el nombre como letrero pintado y foto de día y de noche, habitaciones, pizarra de recepción con horarios, galería y cómo llegar. Estilo de casa de huéspedes con tipografía Alegreya.">
-<meta name="description" content="El confort de lo rústico en el centro histórico: casa de piedra y vigas en la calle Tandapata, San Blas, al pie de Sacsayhuamán. Desayuno en la terraza con vista a la Catedral.">
+<title>Hotel Casa de Campo Cusco · San Blas, con Cusco a tus pies</title>
+<meta name="description" content="Hotel boutique rústico en la ladera de San Blas, Cusco. Terraza mirador, jardín, salón con chimenea y vista a toda la ciudad. Reserva directo al mejor precio.">
 <link rel="icon" href="img/logo.png">
-<link rel="preload" href="fonts/alegreya-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-dia-sm.webp" imagesrcset="img/hero-dia-sm.webp 720w, img/hero-dia.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")</script>
 <style>
-@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Alegreya SC";src:url(fonts/alegreya-sc-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-
-:root{--ink:#241a12;--ink2:#5a4a3b;--paper:#f4ead6;--paper2:#ebdcc0;--wine:#8a1f13;--wine2:#6e170d;--stone:#8b8070;--slate:#2b322d;--chalk:#ece5d3;--wood:#6a4b31;--max:1180px}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-opsz-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-opsz-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#22180f;--ink2:#5b4a3c;--cream:#f6efe2;--sand:#ebdfc8;--clay:#a8341f;--clay2:#8c2716;--wine:#7a1d14;--gold:#c99a4b;--night:#12161f;--r:18px;--max:1200px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font:400 18px/1.6 "Alegreya Sans",Georgia,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+body{font:400 16px/1.65 Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance}
-.sc{font-family:"Alegreya SC",Georgia,serif;font-weight:500;letter-spacing:.02em}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-p{max-width:60ch}
-.lead{font-size:1.15rem;color:var(--ink2)}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.015em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:15px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .25s,background .25s,box-shadow .25s;cursor:pointer;border:0}
+.btn-p{background:var(--clay);color:#fff;box-shadow:0 10px 30px -10px rgba(168,52,31,.6)}
+.btn-p:hover{background:var(--clay2);transform:translateY(-2px)}
+.btn-g{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.35)}
+.btn-g:hover{background:rgba(255,255,255,.25)}
+.btn-o{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-o:hover{background:var(--ink);color:var(--cream)}
 
-/* botones y enlaces: sin flechas, sin píldoras */
-.btn{display:inline-block;padding:13px 22px;font:500 1.02rem "Alegreya Sans",sans-serif;text-decoration:none;border:1.5px solid var(--wine);border-radius:3px;cursor:pointer;transition:background .2s,color .2s}
-.btn-p{background:var(--wine);color:#fff8ec}
-.btn-p:hover{background:var(--wine2);border-color:var(--wine2)}
-.btn-o{color:var(--wine);background:transparent}
-.btn-o:hover{background:var(--wine);color:#fff8ec}
-.ln{color:var(--wine);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-thickness .15s}
-.ln:hover{text-decoration-thickness:2px}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:16px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo img{width:44px;height:44px;filter:invert(1);object-fit:contain}
+.logo b{font-family:Fraunces,serif;font-weight:500;font-size:1.15rem;line-height:1.05;display:block}
+.logo small{font-size:.66rem;letter-spacing:.25em;text-transform:uppercase;opacity:.8}
+.links{display:flex;gap:28px;color:#fff;font-size:.9rem;font-weight:500}
+.links a{opacity:.9;position:relative}.links a:hover{opacity:1}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:1.5px;width:0;background:currentColor;transition:width .3s}.links a:hover::after{width:100%}
+.nav-r{display:flex;align-items:center;gap:12px}
+.lang{background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:7px 12px;font:600 .75rem Inter;cursor:pointer;letter-spacing:.08em}
+.nav .btn{padding:11px 20px;font-size:.85rem}
+.nav.solid{background:rgba(246,239,226,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(34,24,15,.08);padding:10px 0}
+.nav.solid .logo,.nav.solid .links{color:var(--ink)}.nav.solid .logo img{filter:none}
+.nav.solid .lang{color:var(--ink);border-color:rgba(34,24,15,.25)}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.nav.solid .burger{color:var(--ink)}
 
-/* arco de piedra (motivo del logo) */
-.arco{display:block;width:74px;height:56px;color:var(--stone);margin:0 0 28px}
-.arco-c{margin:0 auto}
+/* hero */
+.hero{position:relative;height:100svh;min-height:620px;color:#fff;overflow:hidden;display:flex;align-items:flex-end}
+.hero .bgw{position:absolute;inset:-6% 0 0;will-change:transform}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.6s ease;will-change:transform}
+.hero .bg.night{opacity:0}
+.hero.is-night .bg.night{opacity:1}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,6,.45) 0%,rgba(10,8,6,0) 30%,rgba(10,8,6,.35) 50%,rgba(10,8,6,.85) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding-bottom:clamp(40px,8vh,90px)}
+.hero h1{font-size:clamp(2.6rem,7vw,5.6rem);font-weight:300;max-width:13ch;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.hero p{text-shadow:0 1px 14px rgba(0,0,0,.5)}
+.hero h1 em{font-style:italic;font-weight:500;color:#f3d9a6}
+.hero p{max-width:46ch;margin:18px 0 30px;font-size:1.08rem;opacity:.92}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.dn{display:flex;background:rgba(0,0,0,.35);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px}
+.dn button{background:none;border:0;color:#fff;font:600 .78rem Inter;padding:9px 16px;border-radius:999px;cursor:pointer;letter-spacing:.06em;opacity:.75}
+.dn button.on{background:#fff;color:var(--ink);opacity:1}
 
-/* cabecera */
-.top{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid rgba(36,26,18,.14)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:40px;height:40px;object-fit:contain}
-.brand span{font:700 1.2rem Alegreya,serif}
-.nav{display:flex;gap:22px;font-size:1rem}
-.nav a{text-decoration:none;color:var(--ink2)}
-.nav a:hover{color:var(--wine);text-decoration:underline;text-underline-offset:5px}
-.top-r{display:flex;align-items:center;gap:10px}
-.lang{background:none;border:0;font:500 .95rem "Alegreya SC",serif;color:var(--ink2);cursor:pointer;padding:8px}
-.lang:hover{color:var(--wine)}
-.top .btn{padding:9px 16px;font-size:.95rem}
+.d2{animation-delay:.45s}.d3{animation-delay:.7s}
+@keyframes fu{to{opacity:1;transform:none}}
 
-/* portada */
-.portada{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:calc(100svh - 64px);border-bottom:1px solid rgba(36,26,18,.14)}
-.p-txt{padding:clamp(40px,7vh,90px) clamp(24px,4vw,64px) 48px max(24px,calc((100vw - var(--max))/2 + 24px));display:flex;flex-direction:column;justify-content:center}
-.letrero{font-size:clamp(4.2rem,9.6vw,9.4rem);line-height:.86;color:var(--wine);letter-spacing:-.01em;text-shadow:2px 3px 0 rgba(138,31,19,.13)}
-.letrero .de{font-size:.34em;font-style:italic;font-weight:400;vertical-align:.95em;margin:0 .06em 0 .1em;color:var(--ink)}
-.sello{display:inline-block;align-self:flex-start;margin:30px 0 28px;padding:7px 14px;border:1.5px solid var(--ink);outline:1.5px dashed var(--ink);outline-offset:4px;font-size:1.05rem;transform:rotate(-1.2deg)}
-.lema{font:italic 400 clamp(1.4rem,2.2vw,1.8rem)/1.25 Alegreya,serif;margin-bottom:16px;max-width:22ch}
-.p-txt .lead{margin-bottom:26px;max-width:42ch}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.ctas .ln{font-size:1.02rem}
-.p-foto{position:relative;overflow:hidden;background:var(--paper2);min-height:420px}
-.p-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.4s ease}
-.p-foto .noche{opacity:0}
-.p-foto.is-night .noche{opacity:1}
-.dn{position:absolute;left:16px;bottom:16px;display:flex;background:var(--paper);border:1px solid rgba(36,26,18,.25);border-radius:3px}
-.dn button{background:none;border:0;font:500 .95rem "Alegreya SC",serif;padding:8px 14px;cursor:pointer;color:var(--ink2)}
-.dn button.on{background:var(--ink);color:var(--paper)}
-.p-pie{position:absolute;right:16px;bottom:18px;color:#fff;font:italic .95rem "Alegreya Sans",sans-serif;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+/* booking */
+.book{position:relative;z-index:5;margin-top:-1px;background:var(--ink);color:var(--cream)}
+.book .wrap{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:0;align-items:stretch}
+.book label{display:block;padding:18px 22px;border-right:1px solid rgba(255,255,255,.1)}
+.book span{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
+.book input,.book select{background:none;border:0;color:var(--cream);font:500 1rem Inter;width:100%;color-scheme:dark;outline:0}
+.book select option{color:#000}
+.book .btn{border-radius:0;padding:0 36px;font-size:1rem}
 
-section{padding:clamp(72px,10vw,128px) 0}
+section{padding:clamp(70px,11vw,140px) 0}
 
-/* la casa */
-.casa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,96px);align-items:center}
-.casa h2{font-size:clamp(2.3rem,4.8vw,3.9rem);margin-bottom:24px;max-width:15ch}
-.casa p{color:var(--ink2);margin-bottom:16px}
-.casa p:first-of-type{font-size:1.2rem;color:var(--ink)}
-.marco-arco{position:relative;padding:10px;border:1.5px solid var(--stone);border-radius:50% 50% 4px 4px / 32% 32% 4px 4px}
-.marco-arco img{width:100%;aspect-ratio:4/5.2;object-fit:cover;border-radius:50% 50% 2px 2px / 31% 31% 2px 2px}
-.marco-arco figcaption,.foto figcaption{font:italic .95rem "Alegreya Sans",sans-serif;color:var(--ink2);margin-top:10px}
-.datos{list-style:none;margin-top:28px;border-top:1px solid rgba(36,26,18,.15)}
-.datos li{padding:12px 0;border-bottom:1px solid rgba(36,26,18,.15);display:flex;gap:16px}
-.datos li span:first-child{flex:0 0 9.5rem;color:var(--stone)}
 
-/* desayuno */
-.desayuno{padding-top:0}
-.desayuno .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,5vw,72px);align-items:end}
-.desayuno img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.desayuno h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:400;font-style:italic;margin-bottom:18px}
-.desayuno p{color:var(--ink2)}
+/* intro */
+.intro .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.intro h2{font-size:clamp(2.1rem,4.6vw,3.6rem);margin:14px 0 22px}
+.intro h2 em{color:var(--clay);font-style:italic}
+.intro p{color:var(--ink2);max-width:52ch;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;border-top:1px solid rgba(34,24,15,.14);padding-top:26px}
+.stats b{font-family:Fraunces,serif;font-size:2rem;font-weight:500;display:block;color:var(--wine)}
+.stats small{font-size:.82rem;color:var(--ink2)}
+.collage{position:relative;aspect-ratio:4/4.6}
+.collage img{position:absolute;object-fit:cover;border-radius:var(--r);box-shadow:0 30px 60px -25px rgba(34,24,15,.5)}
+.collage .a{inset:0 18% 22% 0;width:82%;height:78%}
+.collage .b{right:0;bottom:0;width:52%;height:50%;border:8px solid var(--cream)}
+.collage .tag{position:absolute;left:-12px;bottom:12%;background:var(--clay);color:#fff;padding:12px 18px;border-radius:12px;font-family:Fraunces,serif;font-size:1.05rem;transform:rotate(-4deg);box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
 
-/* habitaciones: lista, no tarjetas */
-.habs{background:var(--paper2)}
-.habs h2{font-size:clamp(2rem,3.8vw,3rem);margin-bottom:12px}
-.habs .intro{color:var(--ink2);margin-bottom:44px}
-.hab{display:grid;grid-template-columns:240px 1fr auto;gap:28px;align-items:center;padding:26px 0;border-top:1px solid rgba(36,26,18,.18)}
-.hab:last-of-type{border-bottom:1px solid rgba(36,26,18,.18)}
-.hab img{width:240px;height:170px;object-fit:cover}
-.hab h3{font-size:1.65rem;margin-bottom:6px}
-.hab p{color:var(--ink2);font-size:1.02rem}
-.precio{text-align:right;white-space:nowrap}
-.precio small{display:block;color:var(--stone);font-size:.9rem}
-.precio b{font:700 1.7rem Alegreya,serif;color:var(--wine);display:block;margin-bottom:8px}
-.nota{font-size:.9rem;color:var(--stone);margin-top:18px}
+/* panorama */
+.pano{padding:0;position:relative;height:min(78vh,720px);overflow:hidden;color:#fff}
+.pano img{width:100%;height:120%;object-fit:cover;will-change:transform}
+.pano .cap{position:absolute;inset:auto 0 0;padding:60px 0 50px;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.pano h2{font-size:clamp(2rem,5vw,4rem);font-weight:300;max-width:18ch}
+.pano h2 em{font-style:italic;color:#f3d9a6}
 
-/* espacios */
-.espacios h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:10px}
-.espacios .intro{color:var(--ink2);margin-bottom:40px}
-.mosaico{display:grid;grid-template-columns:repeat(12,1fr);gap:26px 22px}
-.foto{cursor:zoom-in}
-.foto img{width:100%;height:100%;object-fit:cover;transition:filter .3s}
-.foto:hover img{filter:brightness(1.06)}
-.foto .ph{overflow:hidden}
-.m1{grid-column:1/8}.m1 .ph{aspect-ratio:16/11}
-.m2{grid-column:8/13;align-self:end}.m2 .ph{aspect-ratio:4/5}
-.m3{grid-column:1/5}.m3 .ph{aspect-ratio:4/5}
-.m4{grid-column:5/9;margin-top:60px}.m4 .ph{aspect-ratio:4/5}
-.m5{grid-column:9/13}.m5 .ph{aspect-ratio:4/5}
-.m6{grid-column:3/11}.m6 .ph{aspect-ratio:16/9}
+/* rooms */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-top:12px;max-width:16ch}
+.head p{color:var(--ink2);max-width:40ch}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.room{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(34,24,15,.06);transition:transform .4s,box-shadow .4s}
+.room:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(34,24,15,.45)}
+.room .ph{aspect-ratio:4/4.4;overflow:hidden;position:relative}
+.room .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.room:hover .ph img{transform:scale(1.06)}
+.room .badge{position:absolute;top:14px;left:14px;background:var(--cream);color:var(--wine);font-size:.72rem;font-weight:600;padding:6px 11px;border-radius:999px;letter-spacing:.04em}
+.room .bd{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.room h3{font-size:1.5rem}
+.room .feat{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 18px}
+.room .feat span{font-size:.76rem;background:var(--sand);padding:5px 10px;border-radius:999px;color:var(--ink2)}
+.room .pr{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px solid rgba(34,24,15,.1);padding-top:16px}
+.room .pr small{display:block;font-size:.74rem;color:var(--ink2)}
+.room .pr s{color:#9c8d7d;font-size:.85rem;margin-right:6px}
+.room .pr b{font-family:Fraunces,serif;font-size:1.7rem;font-weight:600;color:var(--wine)}
+.room .pr a{font-weight:600;font-size:.9rem;color:var(--clay);display:flex;gap:6px;align-items:center}
+.note{font-size:.8rem;color:var(--ink2);margin-top:18px}
 
-/* pizarra de recepción */
-.llegada{padding:clamp(56px,8vw,96px) 0}
-.pizarra{background:var(--slate);color:var(--chalk);border:12px solid var(--wood);box-shadow:inset 0 0 60px rgba(0,0,0,.35);padding:clamp(28px,5vw,56px);max-width:880px;margin:0 auto;transform:rotate(-.4deg)}
-.pizarra h2{font:italic 400 clamp(2rem,4vw,3rem) Alegreya,serif;margin-bottom:8px}
-.pizarra .sub{color:#bdb6a6;margin-bottom:26px;font-style:italic}
-.pizarra ul{list-style:none}
-.pizarra li{display:flex;align-items:baseline;gap:10px;padding:9px 0;font-size:1.12rem}
-.pizarra li .k{font-family:"Alegreya SC",serif;white-space:nowrap}
-.pizarra li .dots{flex:1;border-bottom:2px dotted rgba(236,229,211,.35);transform:translateY(-5px);min-width:20px}
-.pizarra li .v{text-align:right}
-.pizarra .firma{margin-top:22px;text-align:right;font:italic 1.1rem Alegreya,serif;color:#d8cfbb}
+/* spaces */
+.spaces{background:var(--night);color:#efe6d6}
+.spaces .eyebrow{color:var(--gold)}
+.spaces .head p{color:#b9ad9a}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.tile:hover img{transform:scale(1.05)}
+.tile .t{position:absolute;inset:auto 0 0;padding:40px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.tile h3{font-size:1.35rem;color:#fff}
+.tile p{font-size:.85rem;color:#e7dccb;opacity:.85}
+.w2{grid-column:span 2}.h2{grid-row:span 2}
 
-/* más fotos */
-.mas h2{font-size:clamp(1.6rem,2.6vw,2.1rem);margin-bottom:24px}
-.tira{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.tira button{border:0;padding:0;background:none;cursor:zoom-in;aspect-ratio:1;overflow:hidden}
-.tira img{width:100%;height:100%;object-fit:cover;transition:filter .3s}
-.tira button:hover img{filter:brightness(1.08)}
+/* gallery */
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:1.5px solid rgba(34,24,15,.2);background:none;padding:9px 16px;border-radius:999px;font:500 .85rem Inter;cursor:pointer;color:var(--ink2);transition:.25s}
+.filters button.on,.filters button:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid figure{aspect-ratio:4/3;border-radius:14px;overflow:hidden;cursor:zoom-in;transition:opacity .4s,transform .4s}
+.grid figure.hide{display:none}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.grid figure:hover img{transform:scale(1.04)}
 
 /* lightbox */
-.lb{position:fixed;inset:0;background:rgba(20,15,10,.95);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.lb{position:fixed;inset:0;background:rgba(10,8,6,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:30px}
 .lb.open{display:flex}
-.lb img{max-height:84vh;max-width:92vw}
-.lb button{position:absolute;background:var(--paper);border:0;color:var(--ink);width:44px;height:44px;border-radius:3px;font:500 1.3rem Alegreya,serif;cursor:pointer}
-.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
-.lb .ct{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#d6cbb8;font-style:italic}
+.lb img{max-height:86vh;max-width:92vw;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+.lb .ct{position:absolute;bottom:20px;color:#cbbfae;font-size:.85rem}
 
-/* ubicación */
-.ubic .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
-.ubic h2{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:18px}
-.ubic p{color:var(--ink2);margin-bottom:14px}
-.dir{margin-top:22px;display:flex;flex-direction:column;gap:6px}
-.dir .sc{font-size:1.1rem;color:var(--ink)}
-.mapa{background:var(--paper2);border:1.5px solid var(--stone);aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px}
-.mapa iframe{width:100%;height:100%;border:0}
-.mapa small{color:var(--stone);max-width:30ch}
+/* location */
+.loc .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.loc h2{font-size:clamp(2rem,4.4vw,3.2rem);margin:12px 0 18px}
+.near{list-style:none;margin:24px 0 28px}
+.near li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid rgba(34,24,15,.12)}
+.near li b{font-weight:600}.near li span{color:var(--ink2);font-size:.9rem;text-align:right}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;background:var(--sand);position:relative}
+.map iframe{width:100%;height:100%;border:0;filter:sepia(.25) saturate(.9)}
+.map{display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:24px}
+.map small{color:var(--ink2);max-width:32ch}
+.map .pin{width:44px;height:44px;color:var(--clay)}
+.addr{display:flex;flex-direction:column;gap:6px;color:var(--ink2);font-size:.95rem}
+.addr a{color:var(--clay);font-weight:600}
 
-/* opiniones */
-.opin{background:var(--paper2);padding:clamp(56px,8vw,90px) 0}
-.opin .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,64px);align-items:center}
-.nota-b{font:700 clamp(4rem,8vw,6rem)/1 Alegreya,serif;color:var(--wine)}
-.opin h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:10px}
-.opin p{color:var(--ink2);margin-bottom:12px}
-.opin .links{display:flex;flex-wrap:wrap;gap:8px 22px}
+/* trust */
+.trust{background:var(--sand);text-align:center}
+.trust h2{font-size:clamp(2rem,4.4vw,3.4rem);max-width:20ch;margin:12px auto 18px}
+.trust p{color:var(--ink2);max-width:56ch;margin:0 auto 30px}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:40px 0 36px;text-align:left}
+.perk{background:var(--cream);border-radius:var(--r);padding:24px}
+.perk i{font-style:normal;font-size:1.5rem;display:block;margin-bottom:10px}
+.perk b{display:block;font-family:Fraunces,serif;font-size:1.2rem;font-weight:500;margin-bottom:4px}
+.perk small{color:var(--ink2);font-size:.85rem}
 
-/* cierre */
-.cierre{text-align:left}
-.cierre .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
-.cierre h2{font-size:clamp(2.2rem,5vw,4rem);max-width:14ch}
+/* cta */
+.cta{position:relative;color:#fff;text-align:center;overflow:hidden}
+.cta .bg{position:absolute;inset:0;background:url(img/hero-noche.webp) center/cover}
+.cta::after{content:"";position:absolute;inset:0;background:rgba(12,10,14,.55)}
+.cta .wrap{position:relative;z-index:2}
+.cta h2{font-size:clamp(2.4rem,6vw,4.8rem);font-weight:300;max-width:16ch;margin:14px auto 30px}
+.cta h2 em{font-style:italic;color:#f3d9a6}
 
-footer{background:var(--ink);color:#cdbfa9;padding:48px 0 28px;font-size:1rem}
-footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
-footer h4{color:var(--paper);font:500 1.1rem "Alegreya SC",serif;margin-bottom:8px}
-footer a{color:#e8dcc6}
+footer{background:var(--night);color:#b9ad9a;padding:60px 0 30px;font-size:.9rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#efe6d6;font-family:Fraunces,serif;font-weight:500;font-size:1.1rem;margin-bottom:12px}
 footer a:hover{color:#fff}
-footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;margin-top:12px;font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:20px;margin-top:20px;font-size:.78rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .mbar{display:none}
-.aviso{background:var(--ink);color:var(--paper);text-align:center;font-size:.9rem;padding:6px 16px}
+/* v4: movimiento */
+.prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--clay);transform:scaleX(0);transform-origin:0 50%;z-index:70}
+.iov{display:none}
+.anim .iov{display:flex;position:fixed;inset:0;z-index:90;background:var(--cream);align-items:center;justify-content:center;flex-direction:column;gap:14px;cursor:pointer}
+.iov img{width:120px;height:120px;object-fit:contain}
+.iov span{font:500 1.4rem Fraunces,serif;color:var(--ink)}
+.iov small{font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ink2)}
+.rule{display:block;height:1px;border:0;background:rgba(34,24,15,.25);transform-origin:0 50%;margin:0 0 26px;width:120px}
+.spaces .rule,.dnx .rule{background:rgba(243,217,166,.5)}
+.split-mask{overflow:clip}
+.dnx{position:relative;height:100svh;min-height:560px;overflow:hidden;color:#fff;padding:0}
+.dnx img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dnx .ni{clip-path:circle(0% at 70% 40%)}
+.dnx::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,8,6,.75),rgba(10,8,6,0) 55%);z-index:1}
+.dnx .wrap{position:absolute;left:0;right:0;bottom:clamp(40px,9vh,90px);z-index:2}
+.dnx .tx{display:grid}
+.dnx .tx>div{grid-area:1/1}
+.dnx h2{font-size:clamp(2.2rem,5.4vw,4.4rem);font-weight:300;max-width:16ch}
+.dnx h2 em{font-style:italic;color:#f3d9a6}
+.dnx p{max-width:44ch;opacity:.9;margin-top:12px}
+.dnx .t2{opacity:0}
+.no-pin .dnx .t2{opacity:1;position:relative}
+@media (min-width:961px){
+ .gal-pin .grid{display:flex;gap:18px;width:max-content;padding-right:22px}
+ .gal-pin .grid figure{width:min(34vw,460px);aspect-ratio:4/3.2;margin:0;flex:none}
+ .gal-pin .grid figure:nth-child(3n+2){width:min(26vw,350px);aspect-ratio:3/4}
+ .gal-pin #galeria{overflow:hidden}
+}
+.btn{will-change:transform}
 
 @media (max-width:960px){
- .nav{display:none}
- .portada{grid-template-columns:1fr;min-height:0}
- .p-txt{padding:36px 22px 0;display:contents}
- .p-txt>*{margin-left:22px;margin-right:22px}
- .letrero{margin-top:34px}
- .sello{justify-self:start}
- .p-foto{min-height:0;aspect-ratio:4/4.6;margin:0 0 28px}
- .lema,.p-txt .lead,.ctas{margin-left:22px;margin-right:22px}
- .ctas{margin-bottom:44px}
- .casa .wrap,.desayuno .wrap,.ubic .wrap,.opin .wrap{grid-template-columns:1fr}
- .marco-arco{max-width:420px}
- .hab{grid-template-columns:1fr auto;gap:14px 18px}
- .hab img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:3/2}
- .precio{text-align:left}
- .mosaico{grid-template-columns:1fr 1fr;gap:20px 14px}
- .m1,.m6{grid-column:1/-1}
- .m2,.m3,.m4,.m5{grid-column:auto;margin-top:0}
- .tira{grid-template-columns:repeat(2,1fr)}
+ .links{display:none}.burger{display:block}
+ .links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--cream);color:var(--ink);padding:20px 22px;gap:16px;box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
+ .nav .btn{display:none}
+ .book .wrap{grid-template-columns:1fr 1fr;padding:0}
+ .book label:nth-child(2){border-right:0}
+ .book label:nth-child(3){grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);border-right:0}
+ .book .btn{grid-column:1/-1;padding:18px;justify-content:center}
+ .intro .wrap,.loc .wrap{grid-template-columns:1fr}
+ .rooms{grid-template-columns:1fr;gap:18px}
+ .room .ph{aspect-ratio:4/3.4}
+ .bento{grid-template-columns:1fr 1fr;grid-auto-rows:190px}
+ .bento .w2{grid-column:span 2}
+ .perks{grid-template-columns:1fr 1fr}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
  footer .wrap{grid-template-columns:1fr}
- .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--paper);border-top:1px solid rgba(36,26,18,.2);padding:10px 16px;align-items:center;justify-content:space-between;gap:12px;transform:translateY(105%);transition:transform .3s}
+ .mbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:60;background:var(--ink);color:var(--cream);border-radius:999px;padding:8px 8px 8px 20px;align-items:center;justify-content:space-between;box-shadow:0 20px 40px -10px rgba(0,0,0,.5);transform:translateY(120%);transition:transform .4s}
  .mbar.show{transform:none}
- .mbar small{display:block;color:var(--stone);font-size:.85rem;line-height:1.2}.mbar b{font:700 1.2rem Alegreya,serif;color:var(--wine)}
- footer{padding-bottom:96px}
+ .mbar small{display:block;font-size:.7rem;opacity:.7}.mbar b{font-family:Fraunces,serif;font-size:1.1rem}
+ .mbar .btn{padding:12px 20px}
+ footer{padding-bottom:100px}
 }
 @media (max-width:560px){
- body{font-size:17px}
- .top .btn{display:none}
- .letrero{font-size:clamp(3.6rem,20vw,5.6rem)}
- .pizarra{border-width:8px;transform:none}
- .pizarra li{flex-wrap:wrap;gap:2px 10px}
- .pizarra li .dots{display:none}
- .pizarra li .k{width:100%}
- .pizarra li .v{text-align:left;color:#d8cfbb}
- .datos li span:first-child{flex-basis:7.5rem}
+ .hero-meta{flex-direction:column;align-items:flex-start}
+ .stats b{font-size:1.25rem}
+ .hero::after{background:linear-gradient(180deg,rgba(10,8,6,.5) 0%,rgba(10,8,6,.1) 25%,rgba(10,8,6,.55) 55%,rgba(10,8,6,.85) 100%)}
+ .hero h1{font-size:2.5rem}
+ .collage .tag{left:8px}
+ .perks{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="iov" id="iov" aria-hidden="true"><img src="img/logo.png" alt="" width="120" height="120"><span>Casa de Campo</span><small>Cusco · San Blas</small></div>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="arco" viewBox="0 0 74 56"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M10 55V30a27 27 0 0 1 54 0v25"/><path d="M18 55V31a19 19 0 0 1 38 0v24"/><path d="M37 12v6M24 16l3 5M50 16l-3 5M14 24l5 3M60 24l-5 3"/><path d="M2 55h70"/><rect x="3" y="38" width="6" height="4"/><rect x="65" y="44" width="6" height="4"/></g></symbol>
-</svg>
-
-<p class="aviso" data-i="aviso">Propuesta de rediseño para Casa de Campo Cusco · no es el sitio oficial</p>
-<header class="top">
+<header class="nav" id="nav">
  <div class="wrap">
-  <a href="#top" class="brand"><img src="img/logo.png" alt="Logo de Casa de Campo: un arco de piedra"><span>Casa de Campo</span></a>
-  <nav class="nav">
-   <a href="#casa" data-i="n1">La casa</a><a href="#habitaciones" data-i="n2">Habitaciones</a><a href="#llegada" data-i="n3">Tu llegada</a><a href="#ubicacion" data-i="n4">Cómo llegar</a>
+  <a href="#top" class="logo"><img src="img/logo.png" alt=""><span><b>Casa de Campo</b><small>Cusco · San Blas</small></span></a>
+  <nav class="links" id="links">
+   <a href="#casa" data-i="n1">La casa</a><a href="#habitaciones" data-i="n2">Habitaciones</a><a href="#espacios" data-i="n3">Espacios</a><a href="#galeria" data-i="n4">Galería</a><a href="#ubicacion" data-i="n5">Ubicación</a>
   </nav>
-  <div class="top-r">
-   <button class="lang" id="lang" aria-label="Change language to English">english</button>
+  <div class="nav-r">
+   <button class="lang" id="lang" aria-label="Cambiar idioma">EN</button>
    <a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="book">Reservar</a>
+   <button class="burger" id="burger" aria-label="Menú"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h20M3 13h20M3 18h20"/></svg></button>
   </div>
  </div>
 </header>
 
 <main id="top">
-<section class="portada" style="padding:0">
- <div class="p-txt">
-  <h1 class="letrero">Casa<span class="de">de</span><br>Campo</h1>
-  <p class="sello sc">Tandapata 298 · San Blas · Cusco</p>
-  <figure class="p-foto" id="pfoto">
-   <img class="dia" src="img/hero-dia-sm.webp" srcset="img/hero-dia-sm.webp 720w, img/hero-dia.webp 1600w" sizes="(max-width:960px) 100vw, 55vw" alt="Tejados de San Blas y la ciudad de Cusco de día, vistos desde el jardín del hotel" fetchpriority="high">
-   <img class="noche" src="img/hero-noche-sm.webp" srcset="img/hero-noche-sm.webp 720w, img/hero-noche.webp 1600w" sizes="(max-width:960px) 100vw, 55vw" alt="Cusco iluminado de noche desde la terraza del hotel" loading="lazy">
-   <div class="dn" role="group" aria-label="Ver la foto de día o de noche">
-    <button class="on" data-v="day" data-i="day">de día</button><button data-v="night" data-i="night">de noche</button>
+<section class="hero" id="hero" style="padding:0">
+ <div class="bgw" id="bgw">
+  <img class="bg" src="img/hero-dia-sm.webp" srcset="img/hero-dia-sm.webp 720w, img/hero-dia.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Tejados de San Blas y Cusco de día desde el jardín del hotel" fetchpriority="high">
+  <img class="bg night" src="img/hero-noche-sm.webp" srcset="img/hero-noche-sm.webp 720w, img/hero-noche.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Cusco iluminado de noche desde la terraza del hotel">
+ </div>
+ <div class="wrap hero-in">
+  <p class="eyebrow fade-up" style="color:#f3d9a6" data-i="hEy">Hotel boutique · Barrio de San Blas</p>
+  <h1 class="fade-up d2" data-i="hT">Cusco entero, <em>desde tu balcón.</em></h1>
+  <div class="hero-meta">
+   <div class="fade-up d3">
+    <p data-i="hP">Una casa rústica en la ladera de San Blas, con jardín, chimenea y la mejor vista de la ciudad. A pocos minutos a pie de la Plaza de Armas.</p>
+    <div class="ctas">
+     <a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas"><span data-i="hB">Ver disponibilidad</span> →</a>
+     <a class="btn btn-g" href="#habitaciones" data-i="hB2">Habitaciones desde US$ 33</a>
+    </div>
    </div>
-  </figure>
-  <p class="lema" data-i="lema">El confort de lo rústico en el centro histórico.</p>
-  <p class="lead" data-i="hP">Una casa de piedra y vigas al pie de Sacsayhuamán, en la calle de escalinatas de San Blas. La Plaza de Armas queda a diez minutos, bajando a pie.</p>
-  <div class="ctas">
-   <a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="hB">Ver fechas y precios</a>
-   <a class="ln" href="#habitaciones" data-i="hB2">Habitaciones desde US$ 33,75</a>
+   <div class="dn fade-up d3" role="group" aria-label="Vista">
+    <button class="on" data-v="day" data-i="day">☀ De día</button><button data-v="night" data-i="night">☾ De noche</button>
+   </div>
   </div>
  </div>
 </section>
-<script>
-/* en escritorio la foto va a la derecha, a sangre: se mueve fuera del bloque de texto */
-(function(){const f=document.getElementById('pfoto'),p=f.closest('.portada'),t=p.querySelector('.p-txt');
-function place(){if(innerWidth>960){if(f.parentElement!==p)p.appendChild(f)}else if(f.parentElement!==t){t.insertBefore(f,t.querySelector('.lema'))}}
-place();addEventListener('resize',place)})();
-</script>
 
-<section class="casa" id="casa">
+<form class="book" id="book" onsubmit="return goBook(event)">
  <div class="wrap">
-  <div>
-   <svg class="arco" aria-hidden="true"><use href="#arco"/></svg>
-   <h2 data-i="cT">Piedra, vigas de madera y un jardín en la ladera</h2>
-   <p data-i="cP1">Casa de Campo es un hotel pequeño en lo alto de San Blas, el barrio de artesanos de Cusco. Se llega por Tandapata, la calle de escalinatas de piedra, y desde arriba se ve toda la parte histórica.</p>
-   <p data-i="cP2">Por dentro es una casa con detalles de la región: muros de piedra, vigas en el techo y adornos locales. Afuera, un jardín en terrazas y una terraza para mirar la ciudad.</p>
-   <ul class="datos">
-    <li><span class="sc" data-i="d1k">Barrio</span><span data-i="d1">San Blas, centro histórico</span></li>
-    <li><span class="sc" data-i="d2k">Al lado</span><span data-i="d2">El cerro de Sacsayhuamán</span></li>
-    <li><span class="sc" data-i="d3k">Plaza de Armas</span><span data-i="d3">10 minutos a pie</span></li>
+  <label><span data-i="in">Llegada</span><input type="date" id="ci" required></label>
+  <label><span data-i="out">Salida</span><input type="date" id="co" required></label>
+  <label><span data-i="gu">Huéspedes</span><select id="gu"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+  <button class="btn btn-p" type="submit" data-i="chk">Consultar precio</button>
+ </div>
+</form>
+
+<section class="intro" id="casa">
+ <div class="wrap">
+  <div class="reveal">
+   <hr class="rule">
+   <p class="eyebrow" data-i="iEy">La casa</p>
+   <h2 data-i="iT">Rústica, cálida y <em>colgada sobre la ciudad</em></h2>
+   <p data-i="iP1">Casa de Campo está en San Blas, el barrio de artesanos del centro histórico. Está construida en terrazas sobre la ladera: subes entre enredaderas y escaleras de piedra hasta un jardín con vista a todo Cusco.</p>
+   <p data-i="iP2">De día, sol en la terraza y las montañas al fondo. De noche, la ciudad encendida desde el salón acristalado, con té caliente y chimenea.</p>
+   <div class="stats">
+    <div><b>San Blas</b><small data-i="s1">Centro histórico</small></div>
+    <div><b data-i="s2b">A pie</b><small data-i="s2">Plaza de Armas y Sacsayhuamán</small></div>
+    <div><b>360°</b><small data-i="s3">Vista desde la terraza</small></div>
+   </div>
+  </div>
+  <div class="collage reveal">
+   <img class="a" src="img/fachada-sm.webp" width="720" height="540" srcset="img/fachada-sm.webp 720w, img/fachada.webp 1600w" sizes="(max-width:960px) 80vw, 40vw" alt="Casas de la posada en terrazas entre el jardín" loading="lazy">
+   <img class="b" src="img/escalera-sm.webp" width="720" height="540" alt="Escalera de piedra con enredaderas" loading="lazy">
+   <div class="tag" data-i="tag">Jardín en terrazas</div>
+  </div>
+ </div>
+</section>
+
+<section class="pano" aria-label="Panorámica">
+ <img id="panoImg" src="img/panorama-sm.webp" srcset="img/panorama-sm.webp 720w, img/panorama.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Panorámica de Cusco desde la terraza del hotel" loading="lazy">
+ <div class="cap"><div class="wrap"><p class="eyebrow" style="color:#f3d9a6" data-i="pEy">Vista desde la terraza</p><h2 data-i="pT">Tejados rojos, montañas y <em>todo el valle</em> frente a ti.</h2></div></div>
+</section>
+
+<section id="habitaciones">
+ <div class="wrap">
+  <div class="head reveal">
+   <div><hr class="rule"><p class="eyebrow" data-i="rEy">Habitaciones</p><h2 data-i="rT">Tres maneras de quedarte</h2></div>
+   <p data-i="rP">Madera, vigas a la vista y textiles andinos. Reserva directo: mejor precio garantizado y confirmación inmediata.</p>
+  </div>
+  <div class="rooms">
+   <article class="room reveal">
+    <div class="ph"><img src="img/suite-sm.webp" width="720" height="540" alt="Superior Suite con chimenea" loading="lazy"><span class="badge" data-i="b1">Con chimenea</span></div>
+    <div class="bd"><h3>Superior Suite</h3>
+     <div class="feat"><span data-i="f1a">Chimenea</span><span data-i="f1b">Vista a la ciudad</span><span data-i="f1c">Vigas de madera</span></div>
+     <div class="pr"><div><small data-i="from">Desde / noche</small><s>US$130</s><b>US$<span class="cnt" data-to="104">104</span></b></div><a class="bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="go">Reservar →</a></div>
+    </div>
+   </article>
+   <article class="room reveal">
+    <div class="ph"><img src="img/king-sm.webp" width="540" height="720" alt="Superior King Matrimonial con textiles andinos" loading="lazy"><span class="badge" data-i="b2">Mejor precio</span></div>
+    <div class="bd"><h3>Superior King</h3>
+     <div class="feat"><span data-i="f2a">Cama King</span><span data-i="f2b">Textiles andinos</span><span data-i="f2c">Ideal parejas</span></div>
+     <div class="pr"><div><small data-i="from">Desde / noche</small><s>US$45</s><b>US$<span class="cnt" data-to="33.75" data-dec="2">33.75</span></b></div><a class="bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="go">Reservar →</a></div>
+    </div>
+   </article>
+   <article class="room reveal">
+    <div class="ph"><img src="img/romantic-sm.webp" width="540" height="720" alt="Romantic Superior Matrimonial" loading="lazy"><span class="badge" data-i="b3">Para dos</span></div>
+    <div class="bd"><h3>Romantic Superior</h3>
+     <div class="feat"><span data-i="f3a">Cama matrimonial</span><span data-i="f3b">Luz natural</span><span data-i="f3c">Piso de madera</span></div>
+     <div class="pr"><div><small data-i="from">Desde / noche</small><s>US$60</s><b>US$<span class="cnt" data-to="45">45</span></b></div><a class="bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="go">Reservar →</a></div>
+    </div>
+   </article>
+  </div>
+  <p class="note" data-i="note">Precios publicados en la web oficial el 10-12-2026; la tarifa final la confirma el motor de reservas.</p>
+ </div>
+</section>
+
+<section class="dnx" id="dianoche" aria-label="La terraza de día y de noche">
+ <img class="di" src="img/terraza-sm.webp" srcset="img/terraza-sm.webp 720w, img/terraza.webp 1600w" sizes="100vw" width="1600" height="1200" alt="La terraza del hotel de día, con mesas al sol y la ciudad al fondo" loading="lazy">
+ <img class="ni" src="img/terraza-noche-sm.webp" srcset="img/terraza-noche-sm.webp 720w, img/terraza-noche.webp 1600w" sizes="100vw" width="1600" height="1200" alt="La misma terraza de noche, con las luces de Cusco" loading="lazy">
+ <div class="wrap tx">
+  <div class="t1"><hr class="rule"><p class="eyebrow" style="color:#f3d9a6" data-i="xEy">De día</p><h2 data-i="xT1">Desayuno al sol, con <em>las montañas</em> de fondo.</h2><p data-i="xP1">Desayuno buffet en la terraza, mirando la Catedral y los tejados del centro.</p></div>
+  <div class="t2"><p class="eyebrow" style="color:#f3d9a6" data-i="xEy2">De noche</p><h2 data-i="xT2">La misma terraza, con <em>Cusco encendido.</em></h2><p data-i="xP2">Baja la luz y la ciudad se ilumina entera bajo la casa.</p></div>
+ </div>
+</section>
+
+<section class="spaces" id="espacios">
+ <div class="wrap">
+  <div class="head reveal">
+   <div><hr class="rule"><p class="eyebrow" data-i="eEy">Espacios</p><h2 data-i="eT">Lo que no tiene un hotel cualquiera</h2></div>
+   <p data-i="eP">Rincones para leer, mirar la ciudad o simplemente no hacer nada.</p>
+  </div>
+  <div class="bento">
+   <div class="tile w2 h2 reveal" data-src="img/mirador-noche.webp"><img src="img/mirador-noche-sm.webp" width="720" height="540" srcset="img/mirador-noche-sm.webp 720w, img/mirador-noche.webp 1600w" sizes="(max-width:960px) 100vw, 50vw" alt="Terraza mirador de noche" loading="lazy"><div class="t"><h3 data-i="t1">Terraza mirador</h3><p data-i="t1p">La ciudad iluminada a tus pies.</p></div></div>
+   <div class="tile reveal" data-src="img/salon.webp"><img src="img/salon-sm.webp" width="720" height="540" alt="Salón acristalado" loading="lazy"><div class="t"><h3 data-i="t2">Salón de cristal</h3></div></div>
+   <div class="tile reveal" data-src="img/bar.webp"><img src="img/bar-sm.webp" width="720" height="540" alt="Bar de madera" loading="lazy"><div class="t"><h3 data-i="t3">El bar</h3></div></div>
+   <div class="tile w2 reveal" data-src="img/terraza.webp"><img src="img/terraza-sm.webp" width="720" height="540" alt="Terraza soleada con sillas" loading="lazy"><div class="t"><h3 data-i="t4">Terraza al sol</h3><p data-i="t4p">Desayuno con las montañas de fondo.</p></div></div>
+   <div class="tile w2 reveal" data-src="img/jardin.webp"><img src="img/jardin-sm.webp" width="720" height="540" alt="Jardín con casitas" loading="lazy"><div class="t"><h3 data-i="t5">Jardín</h3><p data-i="t5p">Rosas, árboles y sombra para la tarde.</p></div></div>
+   <div class="tile w2 reveal" data-src="img/te-vista.webp"><img src="img/te-vista-sm.webp" width="720" height="540" alt="Té frente a la ventana con vista nocturna" loading="lazy"><div class="t"><h3 data-i="t6">Té con vista</h3><p data-i="t6p">Mate de coca caliente al caer la noche.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="wrap">
+  <div class="head reveal">
+   <div><hr class="rule"><p class="eyebrow" data-i="gEy">Galería</p><h2 data-i="gT">Mira antes de llegar</h2></div>
+   <div class="filters" id="filters">
+    <button class="on" data-f="all" data-i="fa">Todo</button><button data-f="vista" data-i="fv">Vistas</button><button data-f="jardin" data-i="fj">Jardín</button><button data-f="interior" data-i="fi">Interiores</button><button data-f="hab" data-i="fh">Habitaciones</button>
+   </div>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="loc" id="ubicacion" style="padding-top:0">
+ <div class="wrap">
+  <div class="reveal">
+   <hr class="rule">
+   <p class="eyebrow" data-i="lEy">Ubicación</p>
+   <h2 data-i="lT">En San Blas, a pasos de todo</h2>
+   <p style="color:var(--ink2)" data-i="lP">Calles empedradas, talleres de artesanos y miradores. El hotel queda en lo alto del barrio: tranquilo de noche, cerca de todo de día.</p>
+   <ul class="near">
+    <li><b data-i="a1">Plaza de Armas y Catedral</b><span data-i="a1d">A pocos minutos a pie</span></li>
+    <li><b>Sacsayhuamán</b><span data-i="a2d">Caminando, cuesta arriba</span></li>
+    <li><b data-i="a3">Valle Sagrado</b><span data-i="a3d">Excursión de día</span></li>
+    <li><b>Machu Picchu</b><span data-i="a4d">Tren desde Cusco / Ollantaytambo</span></li>
    </ul>
-  </div>
-  <figure class="marco-arco foto" data-src="img/fachada.webp">
-   <img src="img/fachada-sm.webp" alt="Las casitas del hotel en terrazas, entre plantas y escaleras del jardín" loading="lazy">
-   <figcaption data-i="capF">El jardín sube en terrazas entre las habitaciones.</figcaption>
-  </figure>
- </div>
-</section>
-
-<section class="desayuno">
- <div class="wrap">
-  <figure class="foto" data-src="img/terraza.webp"><img src="img/terraza-sm.webp" alt="Mesas y sillas en la terraza soleada del hotel, con la ciudad al fondo" loading="lazy"></figure>
-  <div>
-   <h2 data-i="dT">Desayuno en la terraza, mirando la Catedral</h2>
-   <p data-i="dP">Cada mañana servimos un desayuno buffet americano en la terraza. Desde la mesa se ve la Catedral y los tejados del centro; con sol, no dan ganas de bajar.</p>
-  </div>
- </div>
-</section>
-
-<section class="habs" id="habitaciones">
- <div class="wrap">
-  <h2 data-i="hT">Habitaciones</h2>
-  <p class="intro" data-i="hI">Hay simples, dobles, triples y familiares; algunas dan al jardín, otras tienen balcón o terraza. Estas son tres de ellas.</p>
-
-  <article class="hab">
-   <img src="img/suite-sm.webp" alt="Superior Suite: cama amplia, vigas de madera y ventana" loading="lazy">
-   <div><h3>Superior Suite</h3><p data-i="r1">La suite con vista a la ciudad. Vigas de madera y espacio para quedarse leyendo.</p></div>
-   <div class="precio"><small data-i="from">desde, por noche</small><b>US$ 104</b><a class="ln bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="go">Reservar</a></div>
-  </article>
-  <article class="hab">
-   <img src="img/king-sm.webp" alt="Superior King Matrimonial con colcha de textil andino" loading="lazy">
-   <div><h3>Superior King Matrimonial</h3><p data-i="r2">Cama king y textiles andinos. La más económica de las tres.</p></div>
-   <div class="precio"><small data-i="from">desde, por noche</small><b>US$ 33,75</b><a class="ln bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="go">Reservar</a></div>
-  </article>
-  <article class="hab">
-   <img src="img/romantic-sm.webp" alt="Romantic Superior Matrimonial con cama de dos plazas y piso de madera" loading="lazy">
-   <div><h3>Romantic Superior Matrimonial</h3><p data-i="r3">Para dos, con cama matrimonial y luz de la mañana.</p></div>
-   <div class="precio"><small data-i="from">desde, por noche</small><b>US$ 45</b><a class="ln bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="go">Reservar</a></div>
-  </article>
-  <p class="nota" data-i="nota">Precios publicados en la web del hotel el 10-12-2026. La tarifa final la confirma el motor de reservas.</p>
- </div>
-</section>
-
-<section class="espacios" id="espacios">
- <div class="wrap">
-  <h2 data-i="eT">Rincones de la casa</h2>
-  <p class="intro" data-i="eI">Jardín, terraza, wifi, lavandería y servicio a la habitación. Y estos lugares para no hacer nada.</p>
-  <div class="mosaico">
-   <figure class="foto m1" data-src="img/mirador-noche.webp"><div class="ph"><img src="img/mirador-noche-sm.webp" alt="La terraza mirador de noche, con las luces de Cusco al fondo" loading="lazy"></div><figcaption data-i="m1">La terraza, cuando se encienden las luces de la ciudad.</figcaption></figure>
-   <figure class="foto m2" data-src="img/escalera.webp"><div class="ph"><img src="img/escalera-sm.webp" alt="Escalera de piedra cubierta de enredaderas" loading="lazy"></div><figcaption data-i="m2">Escaleras de piedra y enredaderas.</figcaption></figure>
-   <figure class="foto m3" data-src="img/salon.webp"><div class="ph"><img src="img/salon-sm.webp" alt="Salón con ventanales y sillones" loading="lazy"></div><figcaption data-i="m3">El salón de ventanales.</figcaption></figure>
-   <figure class="foto m4" data-src="img/te-vista.webp"><div class="ph"><img src="img/te-vista-sm.webp" alt="Una taza de té junto a la ventana, con la ciudad de noche" loading="lazy"></div><figcaption data-i="m4">Un mate de coca antes de dormir.</figcaption></figure>
-   <figure class="foto m5" data-src="img/bar.webp"><div class="ph"><img src="img/bar-sm.webp" alt="Barra de madera del bar del hotel" loading="lazy"></div><figcaption data-i="m5">El bar de madera.</figcaption></figure>
-   <figure class="foto m6" data-src="img/jardin.webp"><div class="ph"><img src="img/jardin-sm.webp" alt="Jardín con árboles, flores y las casitas del hotel" loading="lazy"></div><figcaption data-i="m6">El jardín, a la sombra por la tarde.</figcaption></figure>
-  </div>
- </div>
-</section>
-
-<section class="llegada" id="llegada">
- <div class="wrap">
-  <div class="pizarra">
-   <h2 data-i="lT">Para tu llegada</h2>
-   <p class="sub" data-i="lS">Lo que nos preguntan siempre en recepción.</p>
-   <ul>
-    <li><span class="k" data-i="k1">Entrada</span><span class="dots"></span><span class="v" data-i="v1">de 13:00 a 19:00</span></li>
-    <li><span class="k" data-i="k2">Salida</span><span class="dots"></span><span class="v" data-i="v2">hasta las 10:00</span></li>
-    <li><span class="k" data-i="k3">Desayuno</span><span class="dots"></span><span class="v" data-i="v3">buffet americano, en la terraza</span></li>
-    <li><span class="k" data-i="k4">Recepción</span><span class="dots"></span><span class="v" data-i="v4">abierta las 24 horas</span></li>
-    <li><span class="k" data-i="k5">Aeropuerto</span><span class="dots"></span><span class="v" data-i="v5">tenemos traslado, pídelo en recepción</span></li>
-    <li><span class="k" data-i="k6">Plaza de Armas</span><span class="dots"></span><span class="v" data-i="v6">10 minutos a pie</span></li>
-    <li><span class="k" data-i="k7">Mascotas</span><span class="dots"></span><span class="v" data-i="v7">lo sentimos, no se admiten</span></li>
-   </ul>
-   <p class="firma" data-i="firma">Recepción · Casa de Campo</p>
-  </div>
- </div>
-</section>
-
-<section class="mas" style="padding-top:0">
- <div class="wrap">
-  <h2 data-i="gT">Más fotos de la casa</h2>
-  <div class="tira" id="tira"></div>
- </div>
-</section>
-
-<section class="ubic" id="ubicacion" style="padding-top:0">
- <div class="wrap">
-  <div>
-   <svg class="arco" aria-hidden="true"><use href="#arco"/></svg>
-   <h2 data-i="uT">Cómo llegar a Tandapata</h2>
-   <p data-i="uP1">Tandapata es una calle de escalinatas de piedra en San Blas, la parte alta del centro histórico.</p>
-   <p data-i="uP2">Desde la Plaza de Armas son unos diez minutos caminando. Si llegas en avión, pide el traslado desde el aeropuerto.</p>
-   <div class="dir">
-    <span class="sc">Calle Tandapata 296-298, San Blas, Cusco</span>
-    <a class="ln" href="tel:+51924000917">+51 924 000 917</a>
-    <a class="ln" href="https://www.google.com/maps/dir/?api=1&amp;destination=-13.512053,-71.977676" target="_blank" rel="noopener" data-i="dir">Abrir la ruta en Google Maps</a>
+   <div class="addr">
+    <span>Calle Tandapata 298, San Blas, Cusco, Perú</span>
+    <a href="tel:+51924000917">+51 924 000 917</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=-13.512053,-71.977676" target="_blank" rel="noopener" data-i="dir">Cómo llegar en Google Maps →</a>
    </div>
   </div>
-  <div class="mapa" id="mapa">
-   <svg class="arco arco-c" aria-hidden="true"><use href="#arco"/></svg>
-   <button class="btn btn-o" id="verMapa" data-i="vm">Ver el mapa aquí</button>
-   <small data-i="vmN">El mapa es de Google y solo se carga si lo pides.</small>
-  </div>
+  <div class="map reveal" id="mapa"><svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><button class="btn btn-o" id="verMapa" data-i="vm">Ver el mapa aquí</button><small data-i="vmN">El mapa es de Google y solo se carga si lo pides.</small></div>
  </div>
 </section>
 
-<section class="opin">
- <div class="wrap">
-  <div class="nota-b">7,3</div>
-  <div>
-   <h2 data-i="oT">Lo que dicen los huéspedes en Booking.com</h2>
-   <p data-i="oP">Booking.com 7,3 · Personal 8,2 · Ubicación 8,0 (316 comentarios).</p>
-   <div class="links">
-    <a class="ln" href="https://www.booking.com/searchresults.es.html?ss=Hotel+Casa+de+Campo+Cusco" target="_blank" rel="noopener" data-i="oB">Leer los comentarios en Booking.com</a>
-    <a class="ln" href="https://www.tripadvisor.com.mx/Hotel_Review-g294314-d317538" target="_blank" rel="noopener" data-i="oT2">Opiniones en Tripadvisor</a>
-   </div>
+<section class="trust">
+ <div class="wrap reveal">
+  <p class="eyebrow" data-i="trEy">Reserva directa</p>
+  <h2 data-i="trT">Reserva aquí y sin intermediarios</h2>
+  <p data-i="trP">Disponibilidad en tiempo real, el mejor precio garantizado y confirmación inmediata en el mismo motor seguro que el hotel usa hoy.</p>
+  <div class="perks">
+   <div class="perk"><i>✦</i><b data-i="p1">Mejor precio</b><small data-i="p1d">Más barato que en agencias online.</small></div>
+   <div class="perk"><i>⚡</i><b data-i="p2">Confirmación al instante</b><small data-i="p2d">Recibes tu reserva al momento.</small></div>
+   <div class="perk"><i>☏</i><b data-i="p3">Trato directo</b><small data-i="p3d">Hablas con el hotel, no con un call center.</small></div>
+   <div class="perk"><i>★</i><b>Tripadvisor</b><small data-i="p4d">Lee opiniones reales de huéspedes.</small></div>
   </div>
+  <a class="btn btn-o" href="https://www.tripadvisor.com.mx/Hotel_Review-g294314-d317538" target="_blank" rel="noopener" data-i="tr">Ver opiniones en Tripadvisor →</a>
  </div>
 </section>
 
-<section class="cierre">
- <div class="wrap">
-  <h2 data-i="zT">Te esperamos en lo alto de San Blas</h2>
-  <a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="hB">Ver fechas y precios</a>
+<section class="cta">
+ <div class="bg"></div>
+ <div class="wrap reveal">
+  <p class="eyebrow" style="color:#f3d9a6" data-i="cEy">Tu próxima noche en Cusco</p>
+  <h2 data-i="cT">Despierta con la ciudad <em>a tus pies.</em></h2>
+  <a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="hB">Ver disponibilidad</a>
  </div>
 </section>
 </main>
 
 <footer>
  <div class="wrap">
-  <div><h4>Casa de Campo</h4><p>Calle Tandapata 296-298, San Blas<br>Cusco, Perú</p></div>
+  <div><h4>Casa de Campo Cusco</h4><p>Calle Tandapata 298, San Blas<br>Cusco, Perú</p></div>
   <div><h4 data-i="fc">Contacto</h4><p><a href="tel:+51924000917">+51 924 000 917</a><br><a href="https://www.facebook.com/HotelCasaDeCampoCusco" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tripadvisor.com.mx/Hotel_Review-g294314-d317538" target="_blank" rel="noopener">Tripadvisor</a></p></div>
-  <div><h4 data-i="fr">Reservas</h4><p><a class="bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="fr2">Reserva en línea en la web del hotel</a></p></div>
-  <div class="bot"><span>© 2026 Casa de Campo Cusco</span><span data-i="mvp">Propuesta de rediseño, no es el sitio oficial</span></div>
+  <div><h4 data-i="fr">Reservas</h4><p><a class="bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="fr2">Reserva en línea segura →</a></p></div>
+  <div class="bot"><span>© 2026 Casa de Campo Cusco. <span data-i="rights">Todos los derechos reservados.</span></span><span data-i="mvp">Propuesta de rediseño, no es el sitio oficial</span></div>
  </div>
 </footer>
 
-<div class="mbar" id="mbar"><div><small data-i="from">desde, por noche</small><b>US$ 33,75</b></div><a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="book">Reservar</a></div>
+<div class="mbar" id="mbar"><div><small data-i="from">Desde / noche</small><b>US$ 33.75</b></div><a class="btn btn-p bookurl" href="https://www.casadecampocusco.com/es/reservas" data-i="book">Reservar</a></div>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button class="x" aria-label="Cerrar">×</button><button class="pv" aria-label="Anterior">‹</button><img alt=""><button class="nx" aria-label="Siguiente">›</button><span class="ct"></span></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Cerrar">✕</button><button class="pv" aria-label="Anterior">‹</button><img alt=""><button class="nx" aria-label="Siguiente">›</button><span class="ct"></span></div>
 
 <script>
-const T=[["panorama","Panorámica de Cusco desde la terraza"],["casitas","Las casitas del hotel entre el jardín"],["rosa","Rosas del jardín"],["hab-chimenea","Habitación con chimenea"],["hab-amarilla","Habitación de paredes amarillas"],["lounge-noche","Salón iluminado de noche"],["terraza-noche","La terraza de noche"],["jardin-noche","El jardín iluminado de noche"]];
-const tira=document.getElementById('tira');
-tira.innerHTML=T.map(([n,a],i)=>`<button data-k="${i}" aria-label="Ampliar: ${a}"><img src="img/${n}-sm.webp" alt="${a}" loading="lazy"></button>`).join('');
+var MOTION=false,SPLITS=[];
+const G=[["hero-dia","vista"],["panorama","vista"],["mirador-noche","vista"],["hero-noche","vista"],["terraza","vista"],["terraza-noche","vista"],
+["jardin","jardin"],["escalera","jardin"],["casitas","jardin"],["rosa","jardin"],["sillas","jardin"],["fachada","jardin"],["jardin-noche","jardin"],
+["salon","interior"],["salon2","interior"],["bar","interior"],["lounge-noche","interior"],["te-vista","interior"],
+["suite","hab"],["king","hab"],["romantic","hab"],["hab-amarilla","hab"],["hab-chimenea","hab"]];
+const grid=document.getElementById('grid');
+const GA={"hero-dia":"Cusco de día desde el jardín",panorama:"Panorámica de Cusco desde la terraza","mirador-noche":"Terraza mirador de noche","hero-noche":"Cusco iluminado de noche",terraza:"Terraza soleada","terraza-noche":"Terraza de noche",jardin:"Jardín con casitas",escalera:"Escalera de piedra con enredaderas",casitas:"Casitas del hotel en el jardín",rosa:"Rosas del jardín",sillas:"Sillas en el jardín",fachada:"Casas del hotel en terrazas","jardin-noche":"Jardín iluminado de noche",salon:"Salón acristalado",salon2:"Salón con sillones",bar:"Bar de madera","lounge-noche":"Salón de noche","te-vista":"Té con vista nocturna",suite:"Superior Suite",king:"Superior King Matrimonial",romantic:"Romantic Superior","hab-amarilla":"Habitación de paredes amarillas","hab-chimenea":"Habitación con chimenea"};
+grid.innerHTML=G.map(([n,c],i)=>`<figure data-c="${c}" data-i="${i}"><img src="img/${n}-sm.webp" width="720" height="540" alt="${GA[n]||''}" loading="lazy"></figure>`).join('');
 
 // lightbox
 const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbc=lb.querySelector('.ct');let list=[],cur=0;
-function openLB(items,i){list=items;cur=i;show();lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
-function show(){lbi.src=list[cur][0];lbi.alt=list[cur][1];lbc.textContent=(cur+1)+' / '+list.length}
+function openLB(srcs,i){list=srcs;cur=i;show();lb.classList.add('open');document.body.style.overflow='hidden'}
+function show(){lbi.src=list[cur];lbc.textContent=(cur+1)+' / '+list.length}
 function closeLB(){lb.classList.remove('open');document.body.style.overflow=''}
 lb.querySelector('.x').onclick=closeLB;lb.onclick=e=>{if(e.target===lb)closeLB()};
 lb.querySelector('.pv').onclick=()=>{cur=(cur-1+list.length)%list.length;show()};
 lb.querySelector('.nx').onclick=()=>{cur=(cur+1)%list.length;show()};
 addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')lb.querySelector('.nx').click();if(e.key==='ArrowLeft')lb.querySelector('.pv').click()});
-tira.onclick=e=>{const b=e.target.closest('button');if(b)openLB(T.map(([n,a])=>['img/'+n+'.webp',a]),+b.dataset.k)};
-const F=[...document.querySelectorAll('figure.foto')];
-F.forEach((f,i)=>f.onclick=()=>openLB(F.map(x=>[x.dataset.src,x.querySelector('img').alt]),i));
+grid.onclick=e=>{const f=e.target.closest('figure');if(!f)return;const vis=[...grid.querySelectorAll('figure:not(.hide)')];openLB(vis.map(x=>'img/'+G[x.dataset.i][0]+'.webp'),vis.indexOf(f))};
+document.querySelectorAll('.tile').forEach((t,i,all)=>t.onclick=()=>openLB([...all].map(x=>x.dataset.src),i));
 
-// día / noche: el único momento animado
-const pf=document.getElementById('pfoto');let auto=true;
-function setDN(v){pf.classList.toggle('is-night',v==='night');pf.querySelectorAll('.dn button').forEach(x=>x.classList.toggle('on',x.dataset.v===v))}
-pf.querySelectorAll('.dn button').forEach(b=>b.onclick=e=>{e.stopPropagation();auto=false;setDN(b.dataset.v)});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(auto)setDN(pf.classList.contains('is-night')?'day':'night')},8000);
+// filters
+document.getElementById('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+ const figs=grid.querySelectorAll('figure'),st=window.Flip&&MOTION?Flip.getState(figs):null;
+ figs.forEach(f=>f.classList.toggle('hide',b.dataset.f!=='all'&&f.dataset.c!==b.dataset.f));
+ if(st)Flip.from(st,{duration:.6,ease:'power2.inOut',scale:true,absolute:true,onEnter:el=>gsap.fromTo(el,{opacity:0,scale:.9},{opacity:1,scale:1,duration:.5}),onLeave:el=>gsap.to(el,{opacity:0,scale:.9,duration:.4}),onComplete:()=>ScrollTrigger.refresh()});
+ else if(window.ScrollTrigger)ScrollTrigger.refresh()};
 
-// barra de reserva en móvil
-const mbar=document.getElementById('mbar');
-addEventListener('scroll',()=>mbar.classList.toggle('show',scrollY>innerHeight*.9),{passive:true});
+// day/night
+const hero=document.getElementById('hero');let auto=true;
+document.querySelectorAll('.dn button').forEach(b=>b.onclick=()=>{auto=false;setDN(b.dataset.v)});
+function setDN(v){hero.classList.toggle('is-night',v==='night');document.querySelectorAll('.dn button').forEach(x=>x.classList.toggle('on',x.dataset.v===v))}
+new Image().src='img/hero-noche.webp';
+setInterval(()=>{if(auto)setDN(hero.classList.contains('is-night')?'day':'night')},7000);
 
-// mapa solo bajo pedido
+// nav + barra móvil + progreso
+const nav=document.getElementById('nav'),mbar=document.getElementById('mbar'),prog=document.getElementById('prog');
+function onScroll(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle('solid',y>60);mbar.classList.toggle('show',y>innerHeight*.8);prog.style.transform=`scaleX(${h>0?y/h:0})`}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
 document.getElementById('verMapa').onclick=()=>{document.getElementById('mapa').innerHTML='<iframe title="Mapa de Casa de Campo en San Blas" src="https://maps.google.com/maps?q=-13.512053,-71.977676&z=16&output=embed"></iframe>'};
+document.getElementById('burger').onclick=()=>document.getElementById('links').classList.toggle('open');
+document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));
 
-// idioma
-const EN={n1:"The house",n2:"Rooms",n3:"Arrival",n4:"Getting here",book:"Book",day:"by day",night:"by night",
-lema:"Rustic comfort in the historic centre.",
-hP:"A house of stone and timber beams at the foot of Sacsayhuamán, on the stepped street of San Blas. The Plaza de Armas is a ten-minute walk downhill.",
-hB:"See dates and rates",hB2:"Rooms from US$ 33.75",
-cT:"Stone, timber beams and a hillside garden",
-cP1:"Casa de Campo is a small hotel at the top of San Blas, the artisans' quarter of Cusco. You reach it along Tandapata, the street of stone steps, and from up here you see the whole historic centre.",
-cP2:"Inside, it is a house full of regional details: stone walls, beamed ceilings and local crafts. Outside, a terraced garden and a terrace to look over the city.",
-d1k:"Quarter",d1:"San Blas, historic centre",d2k:"Next door",d2:"The Sacsayhuamán hill",d3k:"Plaza de Armas",d3:"10 minutes on foot",capF:"The garden climbs in terraces between the rooms.",
-dT:"Breakfast on the terrace, facing the Cathedral",dP:"Every morning we serve an American buffet breakfast on the terrace. From the table you see the Cathedral and the rooftops of the centre; on a sunny day, nobody wants to leave.",
-hT:"Rooms",hI:"We have single, double, triple and family rooms; some face the garden, others have a balcony or terrace. Here are three of them.",
-r1:"The suite with a view of the city. Timber beams and room to stay in and read.",r2:"King bed and Andean textiles. The most affordable of the three.",r3:"For two, with a double bed and morning light.",
-from:"from, per night",go:"Book",nota:"Rates as published on the hotel's website on 10 Dec 2026. The final rate is confirmed by the booking engine.",
-eT:"Corners of the house",eI:"Garden, terrace, wifi, laundry and room service. And these places for doing nothing.",
-m1:"The terrace, when the city lights come on.",m2:"Stone steps and climbing vines.",m3:"The lounge with its big windows.",m4:"A coca tea before bed.",m5:"The wooden bar.",m6:"The garden, shady in the afternoon.",
-lT:"For your arrival",lS:"What guests always ask at reception.",k1:"Check-in",v1:"1 pm to 7 pm",k2:"Check-out",v2:"by 10 am",k3:"Breakfast",v3:"American buffet, on the terrace",k4:"Reception",v4:"open 24 hours",k5:"Airport",v5:"transfer available, ask at reception",k6:"Plaza de Armas",v6:"10 minutes on foot",k7:"Pets",v7:"sorry, not allowed",firma:"Reception · Casa de Campo",
-gT:"More photos of the house",
-uT:"Getting to Tandapata",uP1:"Tandapata is a street of stone steps in San Blas, the upper part of the historic centre.",
-uP2:"From the Plaza de Armas it's about a ten-minute walk. Flying in? Ask for the airport transfer.",dir:"Open the route in Google Maps",vm:"Show the map here",vmN:"The map is from Google and only loads if you ask for it.",
-oT:"What guests say on Booking.com",oP:"Booking.com 7.3 · Staff 8.2 · Location 8.0 (316 reviews).",oB:"Read the reviews on Booking.com",oT2:"Reviews on Tripadvisor",
-aviso:"Redesign proposal for Casa de Campo Cusco · not the official site",zT:"See you at the top of San Blas",fc:"Contact",fr:"Bookings",fr2:"Book online on the hotel's website",mvp:"Redesign proposal, not the official site"};
+
+// booking: dates default
+const ci=document.getElementById('ci'),co=document.getElementById('co'),d=new Date(),f=x=>x.toISOString().slice(0,10);
+ci.min=f(d);ci.value=f(new Date(+d+864e5*7));co.value=f(new Date(+d+864e5*10));
+ci.onchange=()=>{co.min=ci.value;if(co.value<=ci.value)co.value=f(new Date(+new Date(ci.value)+864e5*2))};
+function goBook(e){e.preventDefault();window.open(document.querySelector('.bookurl').href,'_blank','noopener');return false}
+
+// i18n
+const EN={n1:"The house",n2:"Rooms",n3:"Spaces",n4:"Gallery",n5:"Location",book:"Book",hEy:"Boutique hotel · San Blas quarter",hT:"All of Cusco, <em>from your balcony.</em>",
+hP:"A rustic house on the San Blas hillside, with a garden, fireplace and the best view of the city. A short walk from the Plaza de Armas.",hB:"Check availability",hB2:"Rooms from US$ 33",day:"☀ By day",night:"☾ By night",
+in:"Check-in",out:"Check-out",gu:"Guests",chk:"Check rates",iEy:"The house",iT:"Rustic, warm and <em>perched above the city</em>",
+iP1:"Casa de Campo sits in San Blas, the artisans' quarter of the historic center. Built in terraces on the hillside: you climb through vines and stone stairs to a garden overlooking all of Cusco.",
+iP2:"By day, sun on the terrace with the mountains behind. By night, the city lit up from the glass lounge, with hot tea and a fireplace.",
+s1:"Historic center",s2b:"On foot",s2:"Plaza de Armas & Sacsayhuamán",s3:"View from the terrace",tag:"Terraced garden",pEy:"View from the terrace",pT:"Red roofs, mountains and <em>the whole valley</em> in front of you.",
+rEy:"Rooms",rT:"Three ways to stay",rP:"Wood, exposed beams and Andean textiles. Book direct: best price guaranteed and instant confirmation.",
+b1:"With fireplace",b2:"Best price",b3:"For two",f1a:"Fireplace",f1b:"City view",f1c:"Wooden beams",f2a:"King bed",f2b:"Andean textiles",f2c:"Great for couples",f3a:"Double bed",f3b:"Natural light",f3c:"Wooden floors",
+from:"From / night",go:"Book →",note:"Prices as published on the official site on 10 Dec 2026; final rate confirmed by the booking engine.",
+eEy:"Spaces",eT:"What an ordinary hotel doesn't have",eP:"Corners to read, gaze at the city or simply do nothing.",t1:"Lookout terrace",t1p:"The city lit up below you.",t2:"Glass lounge",t3:"The bar",t4:"Sunny terrace",t4p:"Breakfast with the mountains behind.",t5:"Garden",t5p:"Roses, trees and afternoon shade.",t6:"Tea with a view",t6p:"Hot coca tea as night falls.",
+gEy:"Gallery",gT:"Look before you arrive",fa:"All",fv:"Views",fj:"Garden",fi:"Interiors",fh:"Rooms",
+lEy:"Location",lT:"In San Blas, steps from everything",lP:"Cobbled streets, artisan workshops and lookouts. The hotel sits at the top of the quarter: quiet at night, close to everything by day.",
+a1:"Plaza de Armas & Cathedral",a1d:"A few minutes' walk",a2d:"Walking, uphill",a3:"Sacred Valley",a3d:"Day trip",a4d:"Train from Cusco / Ollantaytambo",dir:"Get directions on Google Maps →",
+trEy:"Book direct",trT:"Book here, no middlemen",trP:"Real-time availability, best price guaranteed and instant confirmation, on the same secure engine the hotel uses today.",
+p1:"Best price",p1d:"Cheaper than online agencies.",p2:"Instant confirmation",p2d:"Your booking, confirmed right away.",p3:"Direct contact",p3d:"Talk to the hotel, not a call center.",p4d:"Read real guest reviews.",tr:"See reviews on Tripadvisor →",
+cEy:"Your next night in Cusco",cT:"Wake up with the city <em>at your feet.</em>",fc:"Contact",fr:"Bookings",fr2:"Secure online booking →",rights:"All rights reserved.",mvp:"Redesign proposal, not the official site",
+xEy:"By day",xT1:"Breakfast in the sun, with <em>the mountains</em> behind.",xP1:"Buffet breakfast on the terrace, facing the Cathedral and the rooftops of the centre.",xEy2:"By night",xT2:"The same terrace, with <em>Cusco lit up.</em>",xP2:"The light fades and the whole city glows below the house.",vm:"Show the map here",vmN:"The map is from Google and only loads if you ask for it."};
 const ES={};document.querySelectorAll('[data-i]').forEach(el=>ES[el.dataset.i]=el.innerHTML);
 let lang='es';
-document.getElementById('lang').onclick=function(){lang=lang==='es'?'en':'es';const D=lang==='en'?EN:ES;
- document.querySelectorAll('[data-i]').forEach(el=>{if(D[el.dataset.i]!==undefined)el.innerHTML=D[el.dataset.i]});
+document.getElementById('lang').onclick=function(){lang=lang==='es'?'en':'es';const T=lang==='en'?EN:ES;const els=[...document.querySelectorAll('[data-i]')];
+ SPLITS.forEach(x=>x.revert());SPLITS.length=0;
+ const swap=()=>els.forEach(el=>{if(T[el.dataset.i]!==undefined)el.innerHTML=T[el.dataset.i]});
+ if(MOTION){gsap.to(els,{opacity:0,duration:.2,onComplete:()=>{swap();gsap.to(els,{opacity:1,duration:.35})}})}else swap();
  document.querySelectorAll('.bookurl').forEach(a=>a.href='https://www.casadecampocusco.com/'+(lang==='en'?'en/reservation':'es/reservas'));
- document.querySelector('.nota-b').textContent=lang==='en'?'7.3':'7,3';
- document.querySelector('.mbar b').textContent=lang==='en'?'US$ 33.75':'US$ 33,75';
- document.documentElement.lang=lang;this.textContent=lang==='es'?'english':'español';this.setAttribute('aria-label',lang==='es'?'Change language to English':'Cambiar idioma a español')};
+ document.documentElement.lang=lang;this.textContent=lang==='es'?'EN':'ES'};
 </script>
+<script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script><script src="vendor/SplitText.min.js"></script><script src="vendor/Flip.min.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
