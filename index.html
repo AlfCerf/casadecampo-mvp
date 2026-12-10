@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Hotel Casa de Campo Cusco · San Blas, con Cusco a tus pies</title>
 <meta name="claude:search" content="Propuesta de rediseño de la web de un hotel rústico en San Blas, Cusco; no es el sitio oficial. Portada con foto a pantalla completa, intro animada, terraza de día y de noche al hacer scroll, habitaciones, galería deslizable a los lados con filtros y ubicación.">
 <meta name="description" content="Hotel boutique rústico en la ladera de San Blas, Cusco. Terraza mirador, jardín, salón con chimenea y vista a toda la ciudad. Reserva directo al mejor precio.">
@@ -34,6 +35,10 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;let
 .btn-o:hover{background:var(--ink);color:var(--cream)}
 
 /* nav */
+.pbar{position:fixed;top:0;left:0;right:0;z-index:70;height:28px;display:flex;align-items:center;justify-content:center;gap:10px;background:#22180f;color:#f3ebdd;font:500 .72rem/1 Inter,system-ui,sans-serif;letter-spacing:.02em;padding:0 36px;text-align:center}
+.pbar button{position:absolute;right:8px;background:none;border:0;color:inherit;font-size:1rem;cursor:pointer;opacity:.7}
+html.has-pb .nav{top:28px}
+@media (max-width:520px){.pbar .pb-l{display:none}}
 .nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:16px 0}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{display:flex;align-items:center;gap:12px;color:#fff}
@@ -268,6 +273,8 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-
 </style>
 </head>
 <body>
+<div class="pbar" id="pbar" role="note">Propuesta de rediseño<span class="pb-l"> para Casa de Campo Cusco</span> · no es el sitio oficial<button aria-label="Cerrar aviso" onclick="document.documentElement.classList.remove('has-pb');this.parentNode.remove()">×</button></div>
+<script>document.documentElement.classList.add("has-pb")</script>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <div class="iov" id="iov" aria-hidden="true"><img src="img/logo.png" alt="" width="120" height="120"><span>Casa de Campo</span><small>Cusco · San Blas</small></div>
 
