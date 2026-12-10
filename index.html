@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotel Casa de Campo · Tandapata 298, San Blas, Cusco</title>
+<meta name="claude:search" content="Propuesta de rediseño de la web de un hotel rústico en San Blas, Cusco, no es el sitio oficial. Portada editorial con el nombre como letrero pintado y foto de día y de noche, habitaciones, pizarra de recepción con horarios, galería y cómo llegar. Estilo de casa de huéspedes con tipografía Alegreya.">
 <meta name="description" content="El confort de lo rústico en el centro histórico: casa de piedra y vigas en la calle Tandapata, San Blas, al pie de Sacsayhuamán. Desayuno en la terraza con vista a la Catedral.">
 <link rel="icon" href="img/logo.png">
 <link rel="preload" href="fonts/alegreya-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -182,6 +183,7 @@ footer a{color:#e8dcc6}
 footer a:hover{color:#fff}
 footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;margin-top:12px;font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .mbar{display:none}
+.aviso{background:var(--ink);color:var(--paper);text-align:center;font-size:.9rem;padding:6px 16px}
 
 @media (max-width:960px){
  .nav{display:none}
@@ -228,6 +230,7 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-
  <symbol id="arco" viewBox="0 0 74 56"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M10 55V30a27 27 0 0 1 54 0v25"/><path d="M18 55V31a19 19 0 0 1 38 0v24"/><path d="M37 12v6M24 16l3 5M50 16l-3 5M14 24l5 3M60 24l-5 3"/><path d="M2 55h70"/><rect x="3" y="38" width="6" height="4"/><rect x="65" y="44" width="6" height="4"/></g></symbol>
 </svg>
 
+<p class="aviso" data-i="aviso">Propuesta de rediseño para Casa de Campo Cusco · no es el sitio oficial</p>
 <header class="top">
  <div class="wrap">
   <a href="#top" class="brand"><img src="img/logo.png" alt="Logo de Casa de Campo: un arco de piedra"><span>Casa de Campo</span></a>
@@ -470,7 +473,7 @@ gT:"More photos of the house",
 uT:"Getting to Tandapata",uP1:"Tandapata is a street of stone steps in San Blas, the upper part of the historic centre.",
 uP2:"From the Plaza de Armas it's about a ten-minute walk. Flying in? Ask for the airport transfer.",dir:"Open the route in Google Maps",vm:"Show the map here",vmN:"The map is from Google and only loads if you ask for it.",
 oT:"What guests say on Booking.com",oP:"Booking.com 7.3 · Staff 8.2 · Location 8.0 (316 reviews).",oB:"Read the reviews on Booking.com",oT2:"Reviews on Tripadvisor",
-zT:"See you at the top of San Blas",fc:"Contact",fr:"Bookings",fr2:"Book online on the hotel's website",mvp:"Redesign proposal, not the official site"};
+aviso:"Redesign proposal for Casa de Campo Cusco · not the official site",zT:"See you at the top of San Blas",fc:"Contact",fr:"Bookings",fr2:"Book online on the hotel's website",mvp:"Redesign proposal, not the official site"};
 const ES={};document.querySelectorAll('[data-i]').forEach(el=>ES[el.dataset.i]=el.innerHTML);
 let lang='es';
 document.getElementById('lang').onclick=function(){lang=lang==='es'?'en':'es';const D=lang==='en'?EN:ES;
