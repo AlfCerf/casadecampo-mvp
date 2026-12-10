@@ -72,20 +72,10 @@
     gsap.from(b, { clipPath: 'inset(0 0 100% 0)', duration: 1, stagger: .12, ease: 'power3.inOut' });
   } });
 
-  /* 7. Galería: scroll horizontal fijado en escritorio (lista vertical en móvil) */
-  mm.add('(min-width:961px)', function () {
-    root.classList.add('gal-pin');
-    var grid = document.getElementById('grid'), sec = document.getElementById('galeria');
-    var dist = function () { return Math.max(0, grid.scrollWidth - sec.clientWidth + 44); };
-    var tw = gsap.to(grid, { x: function () { return -dist(); }, ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: function () { return '+=' + dist(); }, scrub: .5, pin: true, invalidateOnRefresh: true } });
-    gsap.utils.toArray('#grid figure').forEach(function (f) {
-      gsap.from(f.querySelector('img'), { scale: 1.25, ease: 'none', scrollTrigger: { trigger: f, containerAnimation: tw, start: 'left right', end: 'right left', scrub: true } });
-    });
-    return function () { root.classList.remove('gal-pin'); };
-  });
-  mm.add('(max-width:960px)', function () {
-    ScrollTrigger.batch('#grid figure', { start: 'top 92%', once: true, onEnter: function (b) { gsap.from(b, { y: 30, opacity: 0, stagger: .06, duration: .5 }); } });
-  });
+  /* 7. Galería: carrusel nativo (overflow-x), sin pin: el scroll vertical de la página queda libre */
+  ScrollTrigger.create({ trigger: '#grid', start: 'top 88%', once: true, onEnter: function () {
+    gsap.from('#grid figure:not(.hide)', { x: 60, opacity: 0, duration: .8, stagger: .06, ease: 'power3.out', clearProps: 'opacity,transform' });
+  } });
 
   /* 8. Mapa, CTA final y pie */
   gsap.from('.map', { clipPath: 'inset(0 0 0 100%)', duration: 1.1, ease: 'power3.inOut', scrollTrigger: { trigger: '.map', start: 'top 85%' } });

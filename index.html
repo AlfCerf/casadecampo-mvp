@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotel Casa de Campo Cusco · San Blas, con Cusco a tus pies</title>
-<meta name="claude:search" content="Propuesta de rediseño de la web de un hotel rústico en San Blas, Cusco; no es el sitio oficial. Portada con foto a pantalla completa, intro animada, terraza de día y de noche al hacer scroll, habitaciones, galería horizontal con filtros y ubicación.">
+<meta name="claude:search" content="Propuesta de rediseño de la web de un hotel rústico en San Blas, Cusco; no es el sitio oficial. Portada con foto a pantalla completa, intro animada, terraza de día y de noche al hacer scroll, habitaciones, galería deslizable a los lados con filtros y ubicación.">
 <meta name="description" content="Hotel boutique rústico en la ladera de San Blas, Cusco. Terraza mirador, jardín, salón con chimenea y vista a toda la ciudad. Reserva directo al mejor precio.">
 <link rel="icon" href="img/logo.png">
 <link rel="preload" as="image" href="img/hero-dia-sm.webp" imagesrcset="img/hero-dia-sm.webp 720w, img/hero-dia.webp 1600w" imagesizes="100vw" fetchpriority="high">
@@ -146,9 +146,20 @@ section{padding:clamp(70px,11vw,140px) 0}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filters button{border:1.5px solid rgba(34,24,15,.2);background:none;padding:9px 16px;border-radius:999px;font:500 .85rem Inter;cursor:pointer;color:var(--ink2);transition:.25s}
 .filters button.on,.filters button:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.grid figure{aspect-ratio:4/3;border-radius:14px;overflow:hidden;cursor:zoom-in;transition:opacity .4s,transform .4s}
+.grid{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x proximity;--pad:max(22px,calc((100% - var(--max))/2 + 22px));padding:4px var(--pad) 14px;scroll-padding-inline:var(--pad);scrollbar-width:thin;scrollbar-color:rgba(34,24,15,.3) transparent;outline:0;-webkit-overflow-scrolling:touch}
+.grid:focus-visible{box-shadow:inset 0 0 0 2px var(--clay)}
+.grid figure{flex:none;width:min(78vw,440px);aspect-ratio:4/3.2;margin:0;border-radius:14px;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;background:var(--sand)}
+.grid figure:nth-child(3n+2){width:min(56vw,330px);aspect-ratio:3/4}
 .grid figure.hide{display:none}
+@media (pointer:fine){.grid{cursor:grab}}
+.grid.drag{scroll-snap-type:none;cursor:grabbing;scroll-behavior:auto}
+.grid.drag figure{pointer-events:none}
+.gnav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px}
+.gnav small{color:var(--ink2);font-size:.85rem}
+.gnav div{display:flex;gap:10px}
+.gb{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(34,24,15,.25);background:none;color:var(--ink);font-size:1.4rem;line-height:1;cursor:pointer;transition:background .25s,color .25s,opacity .25s}
+.gb:hover:not(:disabled){background:var(--ink);color:var(--cream)}
+.gb:disabled{opacity:.3;cursor:default}
 .grid img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
 .grid figure:hover img{transform:scale(1.04)}
 
@@ -220,12 +231,6 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-
 .dnx p{max-width:44ch;opacity:.9;margin-top:12px}
 .dnx .t2{opacity:0}
 .no-pin .dnx .t2{opacity:1;position:relative}
-@media (min-width:961px){
- .gal-pin .grid{display:flex;gap:18px;width:max-content;padding-right:22px}
- .gal-pin .grid figure{width:min(34vw,460px);aspect-ratio:4/3.2;margin:0;flex:none}
- .gal-pin .grid figure:nth-child(3n+2){width:min(26vw,350px);aspect-ratio:3/4}
- .gal-pin #galeria{overflow:hidden}
-}
 .btn{will-change:transform}
 
 @media (max-width:960px){
@@ -242,7 +247,8 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-
  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:190px}
  .bento .w2{grid-column:span 2}
  .perks{grid-template-columns:1fr 1fr}
- .grid{grid-template-columns:1fr 1fr;gap:10px}
+ .grid{gap:10px}
+ .gnav small{font-size:.8rem}
  footer .wrap{grid-template-columns:1fr}
  .mbar{display:flex;position:fixed;inset:auto 12px 12px;z-index:60;background:var(--ink);color:var(--cream);border-radius:999px;padding:8px 8px 8px 20px;align-items:center;justify-content:space-between;box-shadow:0 20px 40px -10px rgba(0,0,0,.5);transform:translateY(120%);transition:transform .4s}
  .mbar.show{transform:none}
@@ -406,8 +412,9 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-
     <button class="on" data-f="all" data-i="fa">Todo</button><button data-f="vista" data-i="fv">Vistas</button><button data-f="jardin" data-i="fj">Jardín</button><button data-f="interior" data-i="fi">Interiores</button><button data-f="hab" data-i="fh">Habitaciones</button>
    </div>
   </div>
-  <div class="grid" id="grid"></div>
  </div>
+ <div class="grid" id="grid" tabindex="0" role="region" aria-label="Fotos del hotel, desliza a los lados"></div>
+ <div class="wrap gnav"><small data-i="gHint">Desliza o arrastra para ver más fotos →</small><div><button class="gb" id="gPrev" aria-label="Fotos anteriores">‹</button><button class="gb" id="gNext" aria-label="Más fotos">›</button></div></div>
 </section>
 
 <section class="loc" id="ubicacion" style="padding-top:0">
@@ -490,16 +497,27 @@ lb.querySelector('.x').onclick=closeLB;lb.onclick=e=>{if(e.target===lb)closeLB()
 lb.querySelector('.pv').onclick=()=>{cur=(cur-1+list.length)%list.length;show()};
 lb.querySelector('.nx').onclick=()=>{cur=(cur+1)%list.length;show()};
 addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')lb.querySelector('.nx').click();if(e.key==='ArrowLeft')lb.querySelector('.pv').click()});
-grid.onclick=e=>{const f=e.target.closest('figure');if(!f)return;const vis=[...grid.querySelectorAll('figure:not(.hide)')];openLB(vis.map(x=>'img/'+G[x.dataset.i][0]+'.webp'),vis.indexOf(f))};
+// carrusel: arrastre con mouse, botones y extremos (el scroll vertical nunca se bloquea)
+const gP=document.getElementById('gPrev'),gN=document.getElementById('gNext');let dragged=false;
+function gEnds(){const m=grid.scrollWidth-grid.clientWidth;gP.disabled=grid.scrollLeft<=4;gN.disabled=grid.scrollLeft>=m-4}
+grid.addEventListener('scroll',gEnds,{passive:true});addEventListener('resize',gEnds);addEventListener('load',gEnds);gEnds();
+const gStep=d=>grid.scrollBy({left:d*grid.clientWidth*.75,behavior:'smooth'});
+gP.onclick=()=>gStep(-1);gN.onclick=()=>gStep(1);
+{let sx=0,sl=0,down=false;
+ grid.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;down=true;dragged=false;sx=e.clientX;sl=grid.scrollLeft});
+ addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(!dragged&&Math.abs(dx)>6){dragged=true;grid.classList.add('drag')}if(dragged)grid.scrollLeft=sl-dx});
+ addEventListener('pointerup',()=>{if(!down)return;down=false;if(dragged){grid.classList.remove('drag');setTimeout(()=>dragged=false,0)}});
+ grid.addEventListener('dragstart',e=>e.preventDefault());}
+grid.onclick=e=>{if(dragged)return;const f=e.target.closest('figure');if(!f)return;const vis=[...grid.querySelectorAll('figure:not(.hide)')];openLB(vis.map(x=>'img/'+G[x.dataset.i][0]+'.webp'),vis.indexOf(f))};
 document.querySelectorAll('.tile').forEach((t,i,all)=>t.onclick=()=>openLB([...all].map(x=>x.dataset.src),i));
 
 // filters
 document.getElementById('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;
  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
- const figs=grid.querySelectorAll('figure'),st=window.Flip&&MOTION?Flip.getState(figs):null;
+ const figs=grid.querySelectorAll('figure');
  figs.forEach(f=>f.classList.toggle('hide',b.dataset.f!=='all'&&f.dataset.c!==b.dataset.f));
- if(st)Flip.from(st,{duration:.6,ease:'power2.inOut',scale:true,absolute:true,onEnter:el=>gsap.fromTo(el,{opacity:0,scale:.9},{opacity:1,scale:1,duration:.5}),onLeave:el=>gsap.to(el,{opacity:0,scale:.9,duration:.4}),onComplete:()=>ScrollTrigger.refresh()});
- else if(window.ScrollTrigger)ScrollTrigger.refresh()};
+ grid.scrollTo({left:0});gEnds();
+ if(MOTION)gsap.fromTo(grid.querySelectorAll('figure:not(.hide)'),{opacity:0,x:30},{opacity:1,x:0,duration:.45,stagger:.04,ease:'power2.out',clearProps:'opacity,transform'})};
 
 // day/night
 const hero=document.getElementById('hero');let auto=true;
@@ -534,7 +552,7 @@ rEy:"Rooms",rT:"Three ways to stay",rP:"Wood, exposed beams and Andean textiles.
 b1:"With fireplace",b2:"Best price",b3:"For two",f1a:"Fireplace",f1b:"City view",f1c:"Wooden beams",f2a:"King bed",f2b:"Andean textiles",f2c:"Great for couples",f3a:"Double bed",f3b:"Natural light",f3c:"Wooden floors",
 from:"From / night",go:"Book →",note:"Prices as published on the official site on 10 Dec 2026; final rate confirmed by the booking engine.",
 eEy:"Spaces",eT:"What an ordinary hotel doesn't have",eP:"Corners to read, gaze at the city or simply do nothing.",t1:"Lookout terrace",t1p:"The city lit up below you.",t2:"Glass lounge",t3:"The bar",t4:"Sunny terrace",t4p:"Breakfast with the mountains behind.",t5:"Garden",t5p:"Roses, trees and afternoon shade.",t6:"Tea with a view",t6p:"Hot coca tea as night falls.",
-gEy:"Gallery",gT:"Look before you arrive",fa:"All",fv:"Views",fj:"Garden",fi:"Interiors",fh:"Rooms",
+gEy:"Gallery",gT:"Look before you arrive",gHint:"Swipe or drag to see more photos →",fa:"All",fv:"Views",fj:"Garden",fi:"Interiors",fh:"Rooms",
 lEy:"Location",lT:"In San Blas, steps from everything",lP:"Cobbled streets, artisan workshops and lookouts. The hotel sits at the top of the quarter: quiet at night, close to everything by day.",
 a1:"Plaza de Armas & Cathedral",a1d:"A few minutes' walk",a2d:"Walking, uphill",a3:"Sacred Valley",a3d:"Day trip",a4d:"Train from Cusco / Ollantaytambo",dir:"Get directions on Google Maps →",
 trEy:"Book direct",trT:"Book here, no middlemen",trP:"Real-time availability, best price guaranteed and instant confirmation, on the same secure engine the hotel uses today.",
